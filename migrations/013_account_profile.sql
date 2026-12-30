@@ -1,0 +1,3 @@
+ALTER TABLE users
+  ADD COLUMN address VARCHAR(500) NOT NULL DEFAULT '',
+  ADD COLUMN pending_email TEXT;

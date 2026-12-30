@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" fill="none">
+  <circle cx="280" cy="255" r="205" fill="#fff" opacity=".09"/>
+  <g stroke="#fff" opacity=".55">
+    <circle cx="280" cy="255" r="222" stroke-dasharray="3 9"/>
+    <ellipse cx="280" cy="255" rx="272" ry="102" transform="rotate(-23 280 255)"/>
+  </g>
+  <g stroke="#101d46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="286" cy="457" rx="152" ry="14" fill="#102573" opacity=".6" stroke="none"/>
+    <g transform="rotate(-9 280 280)">
+      <path d="M142 196 222 168 425 199 350 235Z" fill="#db812e"/>
+      <path d="M235 194V154a56 56 0 0 1 112 0v42" stroke-width="17"/>
+      <path d="M235 194V154a56 56 0 0 1 112 0v42" stroke="#fff" stroke-width="8"/>
+      <!-- Phone -->
+      <g transform="rotate(-13 220 170)">
+        <rect x="144" y="62" width="120" height="213" rx="22" fill="#1c326d"/>
+        <rect x="137" y="60" width="120" height="212" rx="21" fill="#adccff"/>
+        <path d="m145 161 102-68v37l-102 68zm0 50 102-68v10l-102 69z" fill="#d6e8ff" stroke="none"/>
+        <rect x="148" y="72" width="54" height="60" rx="14" fill="#7093e3" stroke-width="3"/>
+        <circle cx="164" cy="89" r="10" fill="#263a6d"/>
+        <circle cx="186" cy="114" r="10" fill="#263a6d"/>
+        <circle cx="187" cy="88" r="5" fill="#fff" stroke="none"/>
+      </g>
+      <!-- Headphones -->
+      <g transform="rotate(30 370 190)">
+        <path d="M286 191v-52a87 87 0 0 1 174 0v52" stroke-width="31"/>
+        <path d="M286 191v-52a87 87 0 0 1 174 0v52" stroke="#f8fbff" stroke-width="21"/>
+        <path d="M299 103a82 82 0 0 1 146-3" stroke-width="33"/>
+        <path d="M299 103a82 82 0 0 1 146-3" stroke="#253968" stroke-width="23"/>
+        <path d="M307 84q36-46 89-30" stroke="#667fbb" stroke-width="5"/>
+        <rect x="267" y="154" width="59" height="90" rx="25" fill="white"/>
+        <rect x="303" y="147" width="36" height="102" rx="17" fill="#273e77"/>
+        <rect x="422" y="152" width="60" height="91" rx="26" fill="white"/>
+        <rect x="409" y="145" width="36" height="105" rx="17" fill="#273e77"/>
+        <path d="M469 179v32" stroke="#9dbaff" stroke-width="7"/>
+      </g>
+      <!-- Shopping bag -->
+      <path d="m350 233 75-34 8 211-82 34z" fill="#ff983c"/>
+      <path d="m386 229 4 161 43 20m-43-20-39 54" stroke-width="3"/>
+      <path d="M142 196 358 220 351 444 105 401Z" fill="#ffcc44"/>
+      <path d="m149 204 201 23" stroke="#ffe994" stroke-width="8"/>
+      <path d="m118 388 221 40" stroke="#ffad36" stroke-width="12"/>
+      <circle cx="189" cy="237" r="10" fill="#101d46"/>
+      <circle cx="301" cy="250" r="10" fill="#101d46"/>
+      <path d="M189 237v-43c0-81 112-67 112 12v44" stroke-width="17"/>
+      <path d="M189 237v-43c0-81 112-67 112 12v44" stroke="white" stroke-width="8"/>
+      <path d="m246 273-62 65 43 6-17 53 79-78-46-5 22-38Z" fill="#101d46"/>
+      <path d="m244 266-62 65 43 6-17 53 79-78-46-5 22-38Z" fill="white"/>
+    </g>
+    <path d="m70 115 7 21 21 7-21 7-7 21-7-21-21-7 21-7zM473 317l7 23 23 7-23 7-7 23-7-23-23-7 23-7z" fill="#fff"/>
+    <path d="m291 24 5 15 16 6-16 5-5 16-5-16-16-5 16-6zM92 326l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="#ffcc44" stroke-width="4"/>
+    <path d="M72 232 38 223m35 33-24 5m434-147 24-23m-14 46 28-8" stroke="white" stroke-width="7"/>
+  </g>
+</svg>

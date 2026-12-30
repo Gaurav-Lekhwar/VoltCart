@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "../public/login.html";
+@source "../public/js/account.js";
+
+@theme {
+  --color-volt: #2848ed;
+}
+
+body { font-family: "Segoe UI", Arial, sans-serif; }
+.brand-panel {
+  background-color: #2745ed;
+  background-image: radial-gradient(#ffffff20 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .65; }
+button:focus-visible { outline: 3px solid #7696ff; outline-offset: 4px; }
+.field {
+  @apply mt-2 flex items-center gap-3 rounded-xl border border-slate-300 bg-white px-4 text-slate-500 focus-within:border-volt focus-within:ring-3 focus-within:ring-blue-100;
+}
+.field input { @apply h-13 w-full min-w-0 text-base text-slate-950 outline-none placeholder:text-slate-400; }
+.field svg { @apply size-5 shrink-0; }
+.primary {
+  @apply flex min-h-13 w-full items-center justify-center gap-3 rounded-xl bg-volt font-semibold text-white transition-colors hover:bg-blue-800;
+}
+#message { @apply rounded-lg bg-blue-50 p-3 text-sm text-blue-900; }
+#message.error { @apply bg-red-50 text-red-800; }

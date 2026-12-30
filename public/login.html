@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account | VoltCart</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/account.js" defer></script>
+</head>
+<body class="min-h-dvh text-slate-950 md:grid md:grid-cols-2">
+  <header class="brand-panel relative flex flex-col justify-center px-6 py-5 md:p-10">
+    <div class="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-white md:absolute md:top-10 md:left-11 md:text-3xl">
+      <svg aria-hidden="true" viewBox="0 0 32 36" class="h-9 fill-amber-300"><path d="M14 1H30L18 15H29L3 36l9-16H1Z"/></svg>
+      VoltCart
+    </div>
+    <div class="hidden text-center md:block md:pt-14">
+      <img class="mx-auto w-full max-w-[550px] max-h-[56vh]" src="/images/shop.svg" alt="">
+      <p class="mt-4 text-3xl font-bold tracking-tight text-white lg:text-4xl">Your tech, in one place.</p>
+      <p class="mt-3 text-base text-blue-100">Smartphones, laptops and audio gear.</p>
+    </div>
+  </header>
+  <main class="flex items-center justify-center px-6 py-12 md:px-10">
+    <div class="w-full max-w-[410px]">
+      <h1 id="heading" class="text-4xl font-bold tracking-tight md:text-[40px]">Welcome back</h1>
+      <p id="description" class="mt-3 mb-8 text-slate-600">Sign in to your VoltCart account.</p>
+      <p id="message" class="mb-5" role="status" hidden></p>
+      <button id="retry" class="primary" hidden>Try again</button>
+      <form id="account-form" class="space-y-5" method="post" hidden>
+        <div id="name-row" hidden>
+          <label for="name" class="text-sm font-semibold">Full name</label>
+          <div class="field">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
+            <input id="name" name="name" autocomplete="name" maxlength="100" placeholder="Your name" pattern=".*\S.*">
+          </div>
+        </div>
+        <div>
+          <label for="email" class="text-sm font-semibold">Email address</label>
+          <div class="field">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+            <input id="email" name="email" type="email" required maxlength="254" autocomplete="username" placeholder="you@example.com">
+          </div>
+        </div>
+        <div>
+          <label for="password" class="text-sm font-semibold">Password</label>
+          <div class="field">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v3"/></svg>
+            <input id="password" name="password" type="password" required maxlength="128" autocomplete="current-password" placeholder="Enter your password" aria-describedby="hint">
+            <button id="toggle" type="button" aria-label="Show password" class="p-2 -mr-2 hover:text-volt">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/><path id="slash" d="M2 2 22 22" visibility="hidden"/></svg>
+            </button>
+          </div>
+          <p id="hint" class="mt-2 text-sm text-slate-600" hidden>Use 12 to 128 characters.</p>
+        </div>
+        <button id="submit" class="primary mt-7">
+          <span id="action">Sign in</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
+        <p class="pt-2 text-center text-slate-600">
+          <span id="prompt">New to VoltCart?</span>
+          <button id="switch" type="button" class="font-semibold text-volt hover:underline">Create account</button>
+        </p>
+        <button type="button" id="forgot" class="text-volt">Forgot password?</button>
+      </form>
+      <form id="recovery" hidden class="space-y-5" method="post">
+        <label for="reset-email">Account email</label>
+        <input id="reset-email" type="email" autocomplete="username" required maxlength="254" class="w-full rounded-lg border p-3">
+        <div id="reset-fields" hidden class="space-y-3">
+          <label for="reset-code">Six-digit reset code</label>
+          <input id="reset-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" class="w-full rounded-lg border p-3">
+          <label for="new-password">New password (12 to 128 characters)</label>
+          <input type="password" id="new-password" minlength="12" maxlength="128" autocomplete="new-password" class="w-full rounded-lg border p-3">
+          <button type="button" id="reset-resend" class="text-volt">Resend code</button>
+        </div>
+        <button id="reset-submit" class="primary">Send reset code</button>
+        <button type="button" id="reset-back" class="text-volt">Back to sign in</button>
+      </form>
+      <form id="verification" hidden class="mb-5 space-y-3" method="post">
+        <label for="otp">Email verification code</label>
+        <input class="w-full rounded-lg border p-3" id="otp" required inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" placeholder="6-digit code">
+        <button class="primary">Verify email</button>
+        <button type="button" class="text-volt" id="resend">Send a new code</button>
+      </form>
+      <section id="profile" hidden class="mb-5 space-y-5">
+        <a href="/orders.html" class="block font-semibold text-volt hover:underline">View order history &rarr;</a>
+        <form id="profile-form" class="space-y-3" method="post">
+          <label class="block" for="profile-name">Full name</label>
+          <input id="profile-name" class="w-full rounded-lg border p-3" autocomplete="name" required maxlength="100" pattern=".*\S.*">
+          <label class="block" for="address">Saved address (optional)</label>
+          <textarea id="address" class="w-full rounded-lg border p-3" rows="3" autocomplete="street-address" maxlength="500"></textarea>
+          <button class="primary">Save changes</button>
+        </form>
+        <button type="button" id="profile-reset" class="font-semibold text-volt">Reset password</button>
+      </section>
+      <button id="logout" class="primary" hidden>Sign out</button>
+      <a href="/" class="mt-5 block text-center text-volt">Browse products</a>
+      <noscript>Enable JavaScript to use your VoltCart account.</noscript>
+    </div>
+  </main>
+</body>
+</html>

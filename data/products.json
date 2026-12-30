@@ -1,0 +1,413 @@
+[
+  {
+    "sku": "MOB01",
+    "brand": "realme",
+    "name": "realme C53",
+    "category": "smartphone",
+    "description": "An entry-level 4G phone with 128 GB for photos, messaging apps and offline music.",
+    "price_paise": 899900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "battery_mah": 5000,
+      "charging_watts": 18,
+      "supports_5g": false
+    },
+    "source_url": "https://www.realme.com/in/realme-c53/specs",
+    "image_url": "/images/products/MOB01/front.webp",
+    "alternate_image_url": "/images/products/MOB01/front.webp"
+  },
+  {
+    "sku": "MOB02",
+    "brand": "realme",
+    "name": "realme C55",
+    "category": "smartphone",
+    "description": "A 4G choice with 8 GB of physical RAM and 33 W charging for quick breaks between classes.",
+    "price_paise": 1199900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5000,
+      "charging_watts": 33,
+      "supports_5g": false
+    },
+    "source_url": "https://www.realme.com/in/realme-c55/specs",
+    "image_url": "/images/products/MOB02/front.webp",
+    "alternate_image_url": "/images/products/MOB02/alternate.webp"
+  },
+  {
+    "sku": "MOB03",
+    "brand": "Redmi",
+    "name": "Redmi A4 5G",
+    "category": "smartphone",
+    "description": "An affordable way to get 5G for calls, maps and streaming with a modest app library.",
+    "price_paise": 849900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 4,
+      "storage_gb": 64,
+      "battery_mah": 5160,
+      "charging_watts": 18,
+      "supports_5g": true
+    },
+    "source_url": "https://www.mi.com/in/product/redmi-a4-5g/specs/",
+    "image_url": "/images/products/MOB03/front.webp",
+    "alternate_image_url": "/images/products/MOB03/front.webp"
+  },
+  {
+    "sku": "MOB04",
+    "brand": "Redmi",
+    "name": "Redmi 14C 5G",
+    "category": "smartphone",
+    "description": "A 5G handset with 128 GB of storage and a 5,160 mAh battery for everyday use.",
+    "price_paise": 1099900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "battery_mah": 5160,
+      "charging_watts": 18,
+      "supports_5g": true
+    },
+    "source_url": "https://www.mi.com/in/product/redmi-14c-5g/specs/",
+    "image_url": "/images/products/MOB04/front.webp",
+    "alternate_image_url": "/images/products/MOB04/front.webp"
+  },
+  {
+    "sku": "MOB05",
+    "brand": "Redmi",
+    "name": "Redmi 13 5G",
+    "category": "smartphone",
+    "description": "Eight gigabytes of RAM help with switching between social apps, navigation and music.",
+    "price_paise": 1249900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5030,
+      "charging_watts": 33,
+      "supports_5g": true
+    },
+    "source_url": "https://www.mi.com/in/product/redmi-13-5g/specs/",
+    "image_url": "/images/products/MOB05/front.webp",
+    "alternate_image_url": "/images/products/MOB05/alternate.webp"
+  },
+  {
+    "sku": "MOB06",
+    "brand": "Redmi",
+    "name": "Redmi Note 14 5G",
+    "category": "smartphone",
+    "description": "A midrange 5G phone with room for downloaded shows and a 45 W wired charging option.",
+    "price_paise": 1799900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "battery_mah": 5110,
+      "charging_watts": 45,
+      "supports_5g": true
+    },
+    "source_url": "https://www.mi.com/in/product/redmi-note-14-5g/specs/",
+    "image_url": "/images/products/MOB06/front.webp",
+    "alternate_image_url": "/images/products/MOB06/front.webp"
+  },
+  {
+    "sku": "MOB07",
+    "brand": "Redmi",
+    "name": "Redmi Note 13 Pro 5G",
+    "category": "smartphone",
+    "description": "A 256 GB configuration for photo libraries, paired with 67 W wired charging.",
+    "price_paise": 1999900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "battery_mah": 5100,
+      "charging_watts": 67,
+      "supports_5g": true
+    },
+    "source_url": "https://www.mi.com/in/product/redmi-note-13-pro-5g/specs/",
+    "image_url": "/images/products/MOB07/front.webp",
+    "alternate_image_url": "/images/products/MOB07/front.webp"
+  },
+  {
+    "sku": "LAP01",
+    "brand": "Acer",
+    "name": "Acer Aspire 3 A324-53",
+    "category": "laptop",
+    "description": "A compact 14-inch laptop for class notes, web research and video calls.",
+    "price_paise": 3099000,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 8,
+      "ssd_gb": 512,
+      "processor": "Intel Core i3-1315U",
+      "graphics": "Intel UHD Graphics",
+      "screen_inches": 14
+    },
+    "source_url": "https://store.acer.com/en-in/acer-aspire-3-intel-core-i3-1315u-processor-windows-11-home-8-gb-ram-512-gb-ssd-14-0-35-56-cm-display-steel-gray-a324-53-1-45-kg-thin-and-light-laptop",
+    "image_url": "/images/products/LAP01/front.webp",
+    "alternate_image_url": "/images/products/LAP01/front.webp"
+  },
+  {
+    "sku": "LAP02",
+    "brand": "Acer",
+    "name": "Acer Aspire Lite AL15-42",
+    "category": "laptop",
+    "description": "An entry-level notebook with a roomy 15.6-inch display for documents and coursework.",
+    "price_paise": 2899000,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 8,
+      "ssd_gb": 512,
+      "processor": "AMD Ryzen 3 7330U",
+      "graphics": "AMD Radeon Graphics",
+      "screen_inches": 15.6
+    },
+    "source_url": "https://store.acer.com/en-in/acer-aspire-lite-amd-ryzen-3-7330u-series-processor-windows-11-home-8-gb-ram-512-gb-ssd-15-6-inches-39-62-cm-gray-al15-42-1-65-kg-thin-and-light-laptop",
+    "image_url": "/images/products/LAP02/front.webp",
+    "alternate_image_url": "/images/products/LAP02/front.webp"
+  },
+  {
+    "sku": "LAP03",
+    "brand": "HP",
+    "name": "HP OmniBook 3 14-hy0030AU",
+    "category": "laptop",
+    "description": "A small 14-inch machine with a 1920 × 1200 display for reading and writing.",
+    "price_paise": 3799000,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 8,
+      "ssd_gb": 512,
+      "processor": "AMD Ryzen 3 30",
+      "graphics": "AMD Radeon 610M",
+      "screen_inches": 14
+    },
+    "source_url": "https://www.hp.com/in-en/shop/products/laptops/hp-omnibook-3-laptop-14-hy0030au-d88pppa-acj",
+    "image_url": "/images/products/LAP03/front.webp",
+    "alternate_image_url": "/images/products/LAP03/front.webp"
+  },
+  {
+    "sku": "LAP06",
+    "brand": "Acer",
+    "name": "Acer Aspire Lite AL15-52H",
+    "category": "laptop",
+    "description": "A 15.6-inch Intel laptop with 16 GB of memory for study and everyday development work.",
+    "price_paise": 4899000,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 16,
+      "ssd_gb": 512,
+      "processor": "Intel Core 5 210H",
+      "graphics": "Intel UHD Graphics",
+      "screen_inches": 15.6
+    },
+    "source_url": "https://store.acer.com/en-in/acer-aspire-lite-intel-core-5-processor-210h-16-gb-512gb-ssd-windows-11-home-full-hd-15-6-display-39-62-cm-silver-1-70-kgs-al15-52h-thin-and-light-laptop",
+    "image_url": "/images/products/LAP06/front.webp",
+    "alternate_image_url": "/images/products/LAP06/front.webp"
+  },
+  {
+    "sku": "LAP10",
+    "brand": "Acer",
+    "name": "Acer Nitro V 16 ANV16-I11",
+    "category": "laptop",
+    "description": "A 165 Hz panel paired with 8 GB of dedicated video memory for graphics-heavy games.",
+    "price_paise": 8999000,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 16,
+      "ssd_gb": 512,
+      "processor": "Intel Core i5-14450HX",
+      "graphics": "NVIDIA GeForce RTX 5050 8GB",
+      "screen_inches": 16
+    },
+    "source_url": "https://store.acer.com/en-in/acer-acer-nitro-v-16-gaming-laptop-intel-core-i5-14450hx-processor-nvidia-geforce-rtx-5050-8-gb-gddr7-vram-16-gb-ram-512gb-ssd-16-0-40-64-cm-165-hz-windows-11-home-ms-office-titanic-black-anv16-i11-2-5-kg-rgb-backlight-keyboard",
+    "image_url": "/images/products/LAP10/front.webp",
+    "alternate_image_url": "/images/products/LAP10/front.webp"
+  },
+  {
+    "sku": "LAP12",
+    "brand": "HP",
+    "name": "HP Victus 15-fa3006TX",
+    "category": "laptop",
+    "description": "A 15.6-inch Victus with discrete graphics and a 512 GB SSD for games and project files.",
+    "price_paise": 7199000,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 16,
+      "ssd_gb": 512,
+      "processor": "Intel Core 7 230H",
+      "graphics": "NVIDIA GeForce RTX 3050 6GB",
+      "screen_inches": 15.6
+    },
+    "source_url": "https://www.hp.com/in-en/shop/products/laptops/victus-gaming-laptop-15-fa3006tx-e26q2pa-acj",
+    "image_url": "/images/products/LAP12/front.webp",
+    "alternate_image_url": "/images/products/LAP12/front.webp"
+  },
+  {
+    "sku": "AUD01",
+    "brand": "OnePlus",
+    "name": "OnePlus Nord Buds 3",
+    "category": "audio",
+    "description": "In-ear buds for long listening sessions, with up to eight hours of music even with noise cancellation on.",
+    "price_paise": 219900,
+    "price_type": "demo",
+    "specifications": {
+      "form_factor": "earbuds",
+      "wireless": true,
+      "anc": true,
+      "battery_hours": 12
+    },
+    "source_url": "https://www.oneplus.in/oneplus-nord-buds-3/specs",
+    "image_url": "/images/products/AUD01/front.webp",
+    "alternate_image_url": "/images/products/AUD01/front.webp"
+  },
+  {
+    "sku": "AUD02",
+    "brand": "OnePlus",
+    "name": "OnePlus Nord Buds 3 Pro",
+    "category": "audio",
+    "description": "Use noise cancellation on the commute or switch it off for longer playback between case charges.",
+    "price_paise": 279900,
+    "price_type": "demo",
+    "specifications": {
+      "form_factor": "earbuds",
+      "wireless": true,
+      "anc": true,
+      "battery_hours": 12
+    },
+    "source_url": "https://www.oneplus.in/oneplus-nord-buds-3-pro/specs",
+    "image_url": "/images/products/AUD02/front.webp",
+    "alternate_image_url": "/images/products/AUD02/front.webp"
+  },
+  {
+    "sku": "AUD04",
+    "brand": "OnePlus",
+    "name": "OnePlus Buds Pro 3",
+    "category": "audio",
+    "description": "These in-ear buds offer up to six hours of playback with noise cancellation enabled.",
+    "price_paise": 1099900,
+    "price_type": "demo",
+    "specifications": {
+      "form_factor": "earbuds",
+      "wireless": true,
+      "anc": true,
+      "battery_hours": 10
+    },
+    "source_url": "https://www.oneplus.in/oneplus-buds-pro-3/specs",
+    "image_url": "/images/products/AUD04/front.webp",
+    "alternate_image_url": "/images/products/AUD04/front.webp"
+  },
+  {
+    "sku": "AUD05",
+    "brand": "Sony",
+    "name": "Sony WF-C510",
+    "category": "audio",
+    "description": "Compact buds with an ambient sound mode for hearing announcements on the move.",
+    "price_paise": 399000,
+    "price_type": "demo",
+    "specifications": {
+      "form_factor": "earbuds",
+      "wireless": true,
+      "anc": false,
+      "battery_hours": 11
+    },
+    "source_url": "https://www.sony.co.in/electronics/support/wireless-headphones-bluetooth-headphones/wf-c510/specifications",
+    "image_url": "/images/products/AUD05/front.webp",
+    "alternate_image_url": "/images/products/AUD05/front.webp"
+  },
+  {
+    "sku": "AUD09",
+    "brand": "Sony",
+    "name": "Sony WH-CH720N",
+    "category": "audio",
+    "description": "Over-ear headphones for shared workspaces, with up to 35 hours of music in noise-cancelling mode.",
+    "price_paise": 849000,
+    "price_type": "demo",
+    "specifications": {
+      "form_factor": "headphones",
+      "wireless": true,
+      "anc": true,
+      "battery_hours": 50
+    },
+    "source_url": "https://www.sony.co.in/electronics/support/wireless-headphones-bluetooth-headphones/wh-ch720n/specifications",
+    "image_url": "/images/products/AUD09/front.webp",
+    "alternate_image_url": "/images/products/AUD09/front.webp"
+  },
+  {
+    "sku": "AUD13",
+    "brand": "JBL",
+    "name": "JBL Tune 520BT",
+    "category": "audio",
+    "description": "An on-ear design with a quick top-up option for days when you forget to charge.",
+    "price_paise": 299900,
+    "price_type": "demo",
+    "specifications": {
+      "form_factor": "headphones",
+      "wireless": true,
+      "anc": false,
+      "battery_hours": 57
+    },
+    "source_url": "https://global.jbl.com/on-ear-headphones/TUNE520BT.html",
+    "image_url": "/images/products/AUD13/front.webp",
+    "alternate_image_url": "/images/products/AUD13/front.webp"
+  },
+  {
+    "sku": "AUD15",
+    "brand": "JBL",
+    "name": "JBL Tune 770NC",
+    "category": "audio",
+    "description": "Adaptive noise cancellation and an over-ear fit for long journeys or focused study.",
+    "price_paise": 599900,
+    "price_type": "demo",
+    "specifications": {
+      "form_factor": "headphones",
+      "wireless": true,
+      "anc": true,
+      "battery_hours": 70
+    },
+    "source_url": "https://in.jbl.com/JBLT770NCBLU.html",
+    "image_url": "/images/products/AUD15/front.webp",
+    "alternate_image_url": "/images/products/AUD15/front.webp"
+  },
+  {
+    "sku": "MOB21",
+    "brand": "Google",
+    "name": "Google Pixel 10",
+    "category": "smartphone",
+    "description": "Google Pixel 10 with 12 GB RAM, 256 GB storage and a 4970 mAh battery. Charging figure refers to a 30 W adapter.",
+    "price_paise": 7999900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "battery_mah": 4970,
+      "charging_watts": 30,
+      "supports_5g": true
+    },
+    "source_url": "https://store.google.com/in/product/pixel_10_specs?hl=en-IN",
+    "image_url": "/images/products/MOB21/front.webp",
+    "alternate_image_url": "/images/products/MOB21/front.webp"
+  },
+  {
+    "sku": "MOB22",
+    "brand": "Samsung",
+    "name": "Samsung Galaxy S25",
+    "category": "smartphone",
+    "description": "Samsung Galaxy S25 with 12 GB RAM, 256 GB storage and a 4000 mAh battery. Charging figure refers to a 25 W adapter.",
+    "price_paise": 8099900,
+    "price_type": "demo",
+    "specifications": {
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "battery_mah": 4000,
+      "charging_watts": 25,
+      "supports_5g": true
+    },
+    "source_url": "https://www.samsung.com/in/smartphones/galaxy-s/galaxy-s25-navy-256gb-sm-s931bdbcins/",
+    "image_url": "/images/products/MOB22/front.webp",
+    "alternate_image_url": "/images/products/MOB22/front.webp"
+  }
+]

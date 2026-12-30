@@ -1,0 +1,6 @@
+ALTER TABLE users
+  ADD COLUMN email_verified_at TIMESTAMPTZ,
+  ADD COLUMN otp_hash TEXT,
+  ADD COLUMN otp_expires_at TIMESTAMPTZ,
+  ADD COLUMN otp_sent_at TIMESTAMPTZ,
+  ADD COLUMN otp_attempts INTEGER NOT NULL DEFAULT 0;
